@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS Command Center",
+  "description": "30th-century multi-agent AI command center with holographic voice resonance, vision analysis, and custom neural personas.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
